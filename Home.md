@@ -11,7 +11,5 @@ The images must have the same intensity ranges to be treated fairly unless you k
 ## Step - Apply HDR algorithm
 You can now run the HDR algorithm on the processed data. The sHDR GUI application has a wizard that you can use. An example usage for the command line is
 ```
-itkHighDynamicRangeImageApp.exe --average -
-m --weight 1.0 --lambda 0.8 -b 0.8 -r 0.04 -d 4 -l 3 -p output\HDR_006 .\T2MR.nii.gz .\T1FLIP80_to_T2MR.nii.gz
- .\T2STAR_to_T2MR_aniso.nii.gz
+itkHighDynamicRangeImageApp.exe --average -m --weight 1.0 --lambda 0.8 -b 0.8 -r 0.04 -d 4 -l 3 -p output\HDR_006 .\T2MR.nii.gz .\T1FLIP80_to_T2MR.nii.gz .\T2STAR_to_T2MR_aniso.nii.gz
 ```
